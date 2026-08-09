@@ -2,7 +2,7 @@
 
 ### Eat smarter. Waste less.
 
-![BiteWise Dashboard](assets/screenshots/dashboard.png)
+![BiteWise Dashboard](assets/screenshots/Dashboard.png)
 
 **BiteWise** is a lightweight food-expiry and food-rescue web application that helps users track groceries, identify what needs to be used first, receive expiry reminders, and discover recipe ideas using ingredients that are about to expire.
 
